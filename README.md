@@ -15,7 +15,8 @@ Production-ready Chatbot with FastAPI Backend and Streamlit Frontend.
    ```bash
    docker-compose up --build
    ```
-4. Access Frontend at `http://localhost:8501` and Backend API at `http://localhost:8000/docs`.
+4. Access Frontend at `http://localhost:8501` and Backend API at `http://localhost:8000/docs` (locally)
+TRY OUT: https://huggingface.co/spaces/vKrish14/chatbot-v2
 
 ## Deployment (Railway)
 This repository is structured to be easily deployed on Railway:
